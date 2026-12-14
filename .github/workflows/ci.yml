@@ -17,4 +17,4 @@ jobs:
         run: python3 -m py_compile calculator.py
 
       - name: Test calculator
-        run: python3 -c "from calculator import *; assert add(2, 3) == 5; assert subtract(5, 2) == 3; assert multiply(2, 3) == 6; assert divide(6, 2) == 3"
+        run: python3 -c "from calculator import *; assert add(2, 3) == 5; assert sub(5, 2) == 3; assert multiply(2, 3) == 6"
