@@ -1,0 +1,20 @@
+name: Python CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Python syntax
+        run: python3 -m py_compile calculator.py
+
+      - name: Test calculator
+        run: python3 -c "from calculator import *; assert add(2, 3) == 5; assert subtract(5, 2) == 3; assert multiply(2, 3) == 6; assert divide(6, 2) == 3"
