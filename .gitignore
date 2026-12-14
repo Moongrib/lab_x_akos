@@ -1,2 +1,10 @@
 proverka.txt
 vremen_file.txt
+.env
+.env.*
+*.pem
+*.key
+*.log
+.vscode/
+.venv/
+__pycache__/
