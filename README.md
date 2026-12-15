@@ -1,4 +1,4 @@
 # calculatora zdes net
 nu est addition and subtraction
 teper eshe est multiplication
-This is a simple Python calculator.
+A simple Python calculator for basic mathematical operations.
